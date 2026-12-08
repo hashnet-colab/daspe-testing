@@ -12,11 +12,13 @@ Both sides of a use run an edge. The provider records what it delivered, the cus
 
 ## Where it runs
 
-The edge runs as a container, on Docker or on Kubernetes, on a machine of the company. It needs an outgoing connection to the daSPE accounting service and no incoming one. Its data volume is kept separately from the container, so that the container can be replaced without losing records.
+The edge runs on a machine of the company in one of three editions: as a user service on Linux, as a container on Docker, or on Kubernetes. It needs an outgoing connection to the daSPE accounting service and no incoming one. Its data volume is kept separately from the container, so that the container can be replaced without losing records.
 
 ## How a company receives it
 
 The edge package is issued by the daSPE operator to each participating company together with the company's identity ([Onboarding](ONBOARDING.md), step 3). The package is pinned: every release has a manifest of checksums, and the participant checks the package against it before starting.
+
+The current package is [daSPE meter 0.1.0-rc2](../edge/daspe-meter-0.1.0-rc2/), a release candidate tested on Linux/amd64. It is signed; the participant checks the archive's digest and signature before use and compares the key's fingerprint with the one received at onboarding.
 
 ## A reading
 

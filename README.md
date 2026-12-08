@@ -44,6 +44,6 @@ Participating companies exchange real data and run CPU and GPU workloads for one
 ## For a participant
 
 1. [Onboarding, step by step](docs/ONBOARDING.md)
-2. [The edge and the meter](docs/EDGE.md)
+2. [The edge and the meter](docs/EDGE.md) · [edge package 0.1.0-rc2](edge/daspe-meter-0.1.0-rc2/)
 3. [Connecting AI agents](docs/AGENTS.md)
 4. [Checking a closing from outside](docs/VERIFY.md)

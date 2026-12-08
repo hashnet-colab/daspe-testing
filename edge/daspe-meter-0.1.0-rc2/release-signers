@@ -1,0 +1,3 @@
+# The key whose signature a release archive of the daSPE meter must carry (OpenSSH allowed-signers format).
+# Fingerprint SHA256:t9wx5CiZWu3RBZeqExfNDDAM5RS96D47EvdaOrMB/Fo. Check it against the fingerprint given to you at onboarding.
+daspe-meter-release ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE8MBGYQSisFW5wy31kjUIEo6w0kpWDRNOgRzkWaH/fA
