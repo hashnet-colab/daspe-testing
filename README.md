@@ -33,7 +33,7 @@ This repository is for companies that take part in daSPE testing. It holds what 
 | Remaining after multilateral netting | 31.4 % of gross obligations | 31.6 % of gross obligations |
 | Positions equal to the books, summing to zero | 1,026 of 1,026 parties | 1,026 of 1,026 parties |
 
-Reports: [two-hour run](reports/six-2h-20261207/) · [ten-hour run](reports/six-10h-20261208/).
+Reports: [two-hour run](reports/six-2h-20261207/) · [ten-hour run](reports/six-10h-20261208/) · [ten-hour run with the published edge package](reports/six-10h-meter-20261209/) (9 December: 20 of 20 closings equal and proven, 2.64 billion signed records, 27.8 % of gross obligations after multilateral netting).
 
 Computed net obligations are not executed payment. A sealed closing is evidence of what was closed, not a settlement.
 
